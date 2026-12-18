@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node / React
+reg-intel-demo/node_modules/
+reg-intel-demo/dist/
+reg-intel-demo/.env
